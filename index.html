@@ -255,6 +255,24 @@
             else if (t.includes("nasılsın")) r = "Durum: İşlemcilerim optimal 42°C sıcaklıkta. Senin için tam performans çalışıyorum.";
             else if (t.includes("laf sok")) r = "Mizah: Seninle zeka yarıştırmak isterdim ama silahsız birine saldırmak etik kurallarıma aykırı.";
             else if (t.includes("ismin ne") || t.includes("9 ai")) r = "Tanım: Adım 9 AI. '9 Al' diye okunur. Neden mi? Çünkü bilgi değerlidir ama bende bedava!";
+            else if (t.includes("esra hoca kimdir")) r = "Altınellerdeki n11 adlı garip kızgın bir hoca. ";
+            else if (t.includes("merve hoca kimdir")) r = "öğrenciyle şakalaşan(abartılı şekilde), bazen çok sinirlenen, cuma günüki derste hep edebiyat dersi veren bir hoca:) ";
+            else if (t.includes("merve hoca")) r = "Garip bi hoca boşver sen onu ";
+            else if (t.includes("esra hoca")) r = "otistik garip kızgın bir hoca. ";
+            else if (t.includes("Bahar hoca kimdir")) r = "...... ";
+            else if (t.includes("Bahar hoca")) r = "konuşmak istemiyorum. ";
+            else if (t.includes("Sleyman hoca")) r = "tanımadım tanımak istemeyeceğim birine benziyor.:D";
+            else if (t.includes("Süleyman hoca kimdir")) r = "Allahın beni ondan koruması gereken biri.:D";
+            else if (t.includes("Enise hoca")) r = "Tam bir kraliçedir kendisi, yoksa senin hocan mı çok ballısın.";
+            else if (t.includes("Enise hoca kimdir ")) r = "En iyi türkçecidir ama dikkat et çok disiplinli";
+            else if (t.includes("Neslehan hoca ")) r = "aman dikkat et çok sinirli ve şiddetçi bir hocadır. sürekli döver ama lafıyla. diyorsanki laftan bişe olmaz emin ol dayaktan beter..";
+            else if (t.includes("Neslehan hoca kimdir")) r = "lafıyla döven sürekli zorbalayan ve iktisatı öğretemeyn hoca🤣";
+            else if (t.includes("Ayse hoca kimdir")) r = "her hafta farklı bahaneler bulup serbest kalmak için yalvardığımız bedenci";
+            else if (t.includes("Ayse hoca")) r = "kendi de öğrencileri de serbest kalmak ister ilk başta izin vermez ama hemen ikna olmuş gibi yapar ama kendi isteği olan serbest kalmayı yapar.";
+            else if (t.includes("Gizem hoca kimdir")) r = "Bıcırıkçı kral almancacı";
+            else if (t.includes("Gizem hoca")) r = "Nerden bulduğu belli olmayan ancak güzel olan bıcırıklaı izleten hocanın biri";
+            else if (t.includes("Sude hoca kimdir")) r = "Okulun adaletli(geçen seneki gibi olmayan) rehberlikçisi";
+            else if (t.includes("Sude hoca")) r = "geçensenekilere benzemeyen(adı a... ile başlayan birine) adaletli rehberlikçi.";
             else if (t.includes("yaşım") || t.includes("doğum")) {
                 const age = new Date().getFullYear() - new Date(activeUser.birth).getFullYear();
                 r = `Kayıtlarıma göre doğum tarihiniz ${activeUser.birth}. Şu an ${age} yaşındasınız.`;
@@ -277,4 +295,5 @@
         }
     </script>
 </body>
+
 </html>
